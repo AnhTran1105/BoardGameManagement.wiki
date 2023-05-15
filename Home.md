@@ -12,7 +12,7 @@ Dự án là một đồ án môn học nhằm xây dựng một trang web quả
 * Yêu cầu và cấu hình tối thiểu
 * Cách thức cài đặt và triển khai
 * Yêu cầu đối với môi trường triển khai
-* ác lỗi có thể gặp và giải pháp khắc phục
+* Các lỗi có thể gặp và giải pháp khắc phục
 ### Yêu cầu người dùng
 * Quản lý cửa hàng
 * Khách hàng
